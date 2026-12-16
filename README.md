@@ -5,7 +5,7 @@
 <h1 align="center">Victor Lacerda</h1>
 
 <p align="center">
-  Systems Analysis and Development student at <b>IFSC</b> and Junior Analyst at <b>Veolia</b>.<br>
+  Systems Analysis and Development graduate from <b>IFSC</b> and Junior Analyst at <b>Veolia</b>.<br>
   Interested in software development, networking, and practical solutions to real-world problems.<br>
   Former network analyst. My camera is a b>Nikon D40</b>
 </p>
